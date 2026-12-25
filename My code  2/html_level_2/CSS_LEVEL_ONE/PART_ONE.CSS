@@ -1,0 +1,22 @@
+/*selected tag{
+   property: value;
+}*/
+
+body{
+    background: url(Screenshot_20260124-155058.png);
+    color:rgb(5, 11, 104);
+    background-repeat: no=repeat;
+    background-size: cover;
+}
+
+div{
+    color:skyblue;
+}
+
+h2{
+    color:green;
+}
+
+table{
+    color:purple;
+}
